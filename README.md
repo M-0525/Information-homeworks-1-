@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NOGIZAKA46 LIVE HUB | ARENA COUNTDOWN</title>
+  <title>NOGIZAKA46 LIVE COUNTDOWN</title>
   <style>
     :root {
       --arena-bg: #070510;
