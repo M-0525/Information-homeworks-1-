@@ -504,12 +504,12 @@
       </div>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>日程</th><th>公演名</th><th>会場</th><th>メモ</th></tr></thead>
+          <thead><tr><th>日程</th><th>公演名</th><th>会場</th></tr></thead>
           <tbody>
-            <tr><td>2026/12/16(水)</td><td>6期生全国ツアー2026 FINAL!</td><td>日本武道館</td><td>ツアー千秋楽</td></tr>
-            <tr><td>2026/12/17(木)</td><td>43rdSGアンダーライブ DAY1</td><td>日本武道館</td><td>18:30開演目安</td></tr>
-            <tr><td>2026/12/18(金)</td><td>43rdSGアンダーライブ DAY2</td><td>日本武道館</td><td>卒業セレモニー予定</td></tr>
-            <tr><td>2026/12/19(土)</td><td>乃木坂46 大感謝祭2026</td><td>日本武道館</td><td>年末スペシャル</td></tr>
+            <tr><td>2026/12/16(水)</td><td>6期生全国ツアー2026 FINAL!</td><td>日本武道館</td></tr>
+            <tr><td>2026/12/17(木)</td><td>43rdSGアンダーライブ DAY1</td><td>日本武道館</td></tr>
+            <tr><td>2026/12/18(金)</td><td>43rdSGアンダーライブ DAY2</td><td>日本武道館</td></tr>
+            <tr><td>2026/12/19(土)</td><td>乃木坂46 大感謝祭2026</td><td>日本武道館</td></tr>
           </tbody>
         </table>
       </div>
